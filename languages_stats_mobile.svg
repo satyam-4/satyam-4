@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="154" viewBox="0 0 400 154" font-family="ConsolasFallback,Cascadia Code,Fira Code,ui-monospace,DejaVu Sans Mono,Liberation Mono,Consolas,Menlo,monospace" font-size="14px">
 <rect width="400" height="154" fill="#0b0e1a" rx="15"/>
 <text x="25" y="30" fill="#d8d9f0">top-languages<tspan fill="#565a7a">@</tspan><tspan fill="#f72585">satyam-4</tspan><tspan fill="#23263a"> ──────────────────</tspan></text>
-<rect x="25" y="50" width="174.3" height="12" fill="#3178c6" rx='6'/>
-<rect x="199.3" y="50" width="73.14999999999999" height="12" fill="#4cc9f0" />
-<rect x="272.45" y="50" width="58.449999999999996" height="12" fill="#f7df1e" />
-<rect x="330.9" y="50" width="39.199999999999996" height="12" fill="#1572B6" />
-<rect x="370.09999999999997" y="50" width="2.4499999999999997" height="12" fill="#e34c26" />
-<text y="92"><tspan x="25" fill="#3178c6">● </tspan><tspan fill="#d8d9f0">TypeScript </tspan><tspan fill="#b6b8c9">49.8%</tspan></text>
-<text y="92"><tspan x="200" fill="#4cc9f0">● </tspan><tspan fill="#d8d9f0">Liquid </tspan><tspan fill="#b6b8c9">20.9%</tspan></text>
-<text y="114"><tspan x="25" fill="#f7df1e">● </tspan><tspan fill="#d8d9f0">JavaScript </tspan><tspan fill="#b6b8c9">16.7%</tspan></text>
-<text y="114"><tspan x="200" fill="#1572B6">● </tspan><tspan fill="#d8d9f0">CSS </tspan><tspan fill="#b6b8c9">11.2%</tspan></text>
+<rect x="25" y="50" width="176.75" height="12" fill="#3178c6" rx='6'/>
+<rect x="201.75" y="50" width="72.10000000000001" height="12" fill="#4cc9f0" />
+<rect x="273.85" y="50" width="57.39999999999999" height="12" fill="#f7df1e" />
+<rect x="331.25" y="50" width="38.5" height="12" fill="#1572B6" />
+<rect x="369.75" y="50" width="2.4499999999999997" height="12" fill="#e34c26" />
+<text y="92"><tspan x="25" fill="#3178c6">● </tspan><tspan fill="#d8d9f0">TypeScript </tspan><tspan fill="#b6b8c9">50.5%</tspan></text>
+<text y="92"><tspan x="200" fill="#4cc9f0">● </tspan><tspan fill="#d8d9f0">Liquid </tspan><tspan fill="#b6b8c9">20.6%</tspan></text>
+<text y="114"><tspan x="25" fill="#f7df1e">● </tspan><tspan fill="#d8d9f0">JavaScript </tspan><tspan fill="#b6b8c9">16.4%</tspan></text>
+<text y="114"><tspan x="200" fill="#1572B6">● </tspan><tspan fill="#d8d9f0">CSS </tspan><tspan fill="#b6b8c9">11%</tspan></text>
 <text y="136"><tspan x="25" fill="#e34c26">● </tspan><tspan fill="#d8d9f0">HTML </tspan><tspan fill="#b6b8c9">0.7%</tspan></text>
 </svg>
